@@ -8,3 +8,9 @@ npm-debug.log
 .DS_Store
 *.tgz
 .npmrc
+.env
+.env.*
+*.pem
+*.key
+*token*.txt
+*_token*

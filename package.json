@@ -21,7 +21,8 @@
     "LICENSE"
   ],
   "scripts": {
-    "test": "node --test && node test-robust.js && node test-verify.js"
+    "test": "node --test && node test-robust.js && node test-verify.js",
+    "prepublishOnly": "node scripts-preflight.js"
   },
   "keywords": [
     "arabic",
