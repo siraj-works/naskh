@@ -1,0 +1,9 @@
+node_modules/
+package-lock.json
+*.pdf
+!docs/**/*.pdf
+*.png
+!assets/**/*.png
+npm-debug.log
+.DS_Store
+*.tgz

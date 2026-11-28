@@ -1,0 +1,59 @@
+{
+  "name": "naskh",
+  "version": "0.1.0",
+  "description": "Arabic & RTL text preparation for PDF and canvas renderers: UAX#9 bidi reordering + contextual Arabic shaping. Logical in, renderer-ready out.",
+  "main": "src/index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": "./src/index.js",
+    "./pdfkit": "./src/integrations/pdfkit.js",
+    "./assets/*": "./assets/*"
+  },
+  "files": [
+    "src",
+    "assets/Amiri-Regular.ttf",
+    "assets/OFL.txt",
+    "index.d.ts",
+    "README.md",
+    "LIMITATIONS.md",
+    "CHANGELOG.md",
+    "SECURITY.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test && node test-robust.js && node test-verify.js"
+  },
+  "keywords": [
+    "arabic",
+    "rtl",
+    "bidi",
+    "bidirectional",
+    "shaping",
+    "arabic-shaping",
+    "pdf",
+    "pdfkit",
+    "canvas",
+    "text",
+    "uax9",
+    "presentation-forms",
+    "visual-order"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "bidi-js": "^1.0.3"
+  },
+  "engines": {
+    "node": ">=14"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/siraj-works/naskh.git"
+  },
+  "homepage": "https://github.com/siraj-works/naskh#readme",
+  "bugs": "https://github.com/siraj-works/naskh/issues",
+  "author": "Siraj Works contributors",
+  "devDependencies": {
+    "pdfkit": "^0.15.0",
+    "canvas": "^2.11.2"
+  }
+}
