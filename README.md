@@ -12,7 +12,7 @@ Built on [bidi-js](https://github.com/lojjic/bidi-js), a conformance-tested UAX#
 implementation (MIT license). naskh does not re-implement the bidi algorithm.
 
 ```
-npm install naskh
+npm install @siraj-works/naskh
 ```
 
 ## Which renderer are you using?
@@ -33,7 +33,7 @@ repository (see `test/` and `examples/`). We do not claim support we have not ru
 
 ```js
 const PDFDocument = require('pdfkit');
-const { drawText } = require('naskh/pdfkit');
+const { drawText } = require('@siraj-works/naskh/pdfkit');
 
 const doc = new PDFDocument();
 doc.registerFont('amiri', 'Amiri-Regular.ttf');
@@ -49,7 +49,7 @@ Single-line only in v0.1 (no automatic wrapping) — see LIMITATIONS.md.
 ## Quick start: node-canvas
 
 ```js
-const naskh = require('naskh');
+const naskh = require('@siraj-works/naskh');
 const pieces = naskh.visualPieces(text, { engine: 'pango' });
 let x = rightEdge - pieces.reduce((w, p) => w + ctx.measureText(p.text).width, 0);
 for (const p of pieces) { ctx.fillText(p.text, x, y); x += ctx.measureText(p.text).width; }
@@ -60,7 +60,7 @@ See `examples/canvas.js`.
 ## Quick start: generic (no shaping engine)
 
 ```js
-const naskh = require('naskh');
+const naskh = require('@siraj-works/naskh');
 const visual = naskh.prepare('مرحبا بالعالم', { renderer: 'generic' });
 // visual-order string of Arabic Presentation Forms-B codepoints;
 // paint it left-to-right with a font that covers presentation forms (e.g. Amiri).

@@ -1,5 +1,5 @@
 {
-  "name": "naskh",
+  "name": "@siraj-works/naskh",
   "version": "0.1.0",
   "description": "Arabic & RTL text preparation for PDF and canvas renderers: UAX#9 bidi reordering + contextual Arabic shaping. Logical in, renderer-ready out.",
   "main": "src/index.js",
