@@ -81,6 +81,10 @@ const visual = naskh.prepare('مرحبا بالعالم', { renderer: 'generic' 
 first strong character). Multiline input: `\n` splits paragraphs, each handled
 independently.
 
+TypeScript types ship with the package for both entry points
+(`@siraj-works/naskh` and `@siraj-works/naskh/pdfkit`); they resolve under
+`node`, `node16`/`nodenext` and `bundler` module resolution.
+
 ## Fonts
 
 Shaped output and presentation forms need a font that covers Arabic Presentation
@@ -106,5 +110,5 @@ coverage first.
 
 ## License
 
-MIT. Dependencies: bidi-js (MIT). Example font Amiri is OFL-1.1 (font files are
-not part of the package).
+MIT. Dependencies: bidi-js (MIT). The Amiri font in `assets/` is OFL-1.1 and
+ships with the package; other fonts are your choice.

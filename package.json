@@ -1,13 +1,20 @@
 {
   "name": "@siraj-works/naskh",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Arabic & RTL text preparation for PDF and canvas renderers: UAX#9 bidi reordering + contextual Arabic shaping. Logical in, renderer-ready out.",
   "main": "src/index.js",
   "types": "index.d.ts",
   "exports": {
-    ".": "./src/index.js",
-    "./pdfkit": "./src/integrations/pdfkit.js",
-    "./assets/*": "./assets/*"
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./pdfkit": {
+      "types": "./pdfkit.d.ts",
+      "default": "./src/integrations/pdfkit.js"
+    },
+    "./assets/*": "./assets/*",
+    "./package.json": "./package.json"
   },
   "files": [
     "src",
@@ -18,7 +25,8 @@
     "LIMITATIONS.md",
     "CHANGELOG.md",
     "SECURITY.md",
-    "LICENSE"
+    "LICENSE",
+    "pdfkit.d.ts"
   ],
   "scripts": {
     "test": "node --test && node test-robust.js && node test-verify.js",
